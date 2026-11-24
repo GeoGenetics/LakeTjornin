@@ -18,7 +18,7 @@ Overall the analysis can be split into:
 2. Taxonomic refinement, DNA Age/Damage models, filtering, and visualization [here](https://github.com/GeoGenetics/Tjornin_Butterfly)
 3. Haplogroup determination using phylogenetic placement of animal mitochondrial DNA [here](https://github.com/YCWangLab/Tjornin_mitochondrial_placement/tree/main)
 4. Microbial taxonomic profiling, diversity analyses, source-tracking approaches and functional profiling: [here](https://github.com/mateumenendez/tjornin-microbial-analysis/tree/acdcd0b945c2d48fff3c3caa51d3223c29c0ba9f)
-5. Metagenomic barcode analysis: [here] (https://github.com/nicolaavogel/meta_barcode_analysis/tree/fc9b515c635e932777a79414a2b4f56eef78fa02)
+5. Metagenomic barcode analysis: [here](https://github.com/nicolaavogel/meta_barcode_analysis/tree/fc9b515c635e932777a79414a2b4f56eef78fa02)
 6. Taxonomic overmatching analysis for Rosaceae and Poaceae taxa: [here](https://github.com/nicolaavogel/taxonomic_overmatching/tree/d3ccad5568ea91f09221835947ece556e3d5495e)
 7. Barley type analysis [here](https://github.com/abigailramsoe/barley/tree/main)
 8. Co-occurrence network analysis [here](https://github.com/fantin-mesny/Cooccurrence-network-in-Tj-rnin-sediments)
