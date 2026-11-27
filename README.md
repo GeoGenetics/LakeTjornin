@@ -22,3 +22,5 @@ Overall the analysis can be split into:
 6. Taxonomic overmatching analysis for Rosaceae and Poaceae taxa: [here](https://github.com/nicolaavogel/taxonomic_overmatching/tree/d3ccad5568ea91f09221835947ece556e3d5495e)
 7. Barley type analysis [here](https://github.com/abigailramsoe/barley/tree/main)
 8. Co-occurrence network analysis [here](https://github.com/fantin-mesny/Cooccurrence-network-in-Tj-rnin-sediments)
+
+Lastly, we added the tephra for Lake Tjoernen as an Excel sheet. 
