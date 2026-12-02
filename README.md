@@ -23,4 +23,6 @@ Overall the analysis can be split into:
 7. Barley type analysis [here](https://github.com/abigailramsoe/barley/tree/main)
 8. Co-occurrence network analysis [here](https://github.com/fantin-mesny/Cooccurrence-network-in-Tj-rnin-sediments)
 
-Lastly, we added the tephra for Lake Tjornin as an Excel sheet. 
+Lastly, we added individual files of interest from the paper: 
+1. The tephra information for Lake Tjornin as an Excel sheet (Tjoernen_Tephra_Supp_24.7.25.xlsx)
+2. XRF data for Lake Tjornin as 2 Excel sheets (ISL20222 T3B_compiled_data.xlsx, tjoernen_14_7_Update_feb_2024.xlsx)
