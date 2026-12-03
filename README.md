@@ -25,4 +25,4 @@ Overall the analysis can be split into:
 
 Lastly, we added individual files of interest from the paper: 
 1. The tephra information for Lake Tjornin as an Excel sheet (Tjoernen_Tephra_Supp_24.7.25.xlsx)
-2. XRF data for Lake Tjornin as 2 Excel sheets (ISL20222 T3B_compiled_data.xlsx, tjoernen_14_7_Update_feb_2024.xlsx)
+2. XRF data for Lake Tjornin as an Excel sheet (ISL2022_Tjornen_XRFdata.xlsx)
