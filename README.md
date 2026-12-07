@@ -11,17 +11,13 @@ bioRxiv 2025.10.08.681091; doi: https://doi.org/10.1101/2025.10.08.681091
 
 We here document the computational and analytical workflows supporting the preprint: from raw sequence data through bioinformatic processing, statistical analyses, visualisations, and interpretation. The analysis consists of several workflows linked below. All linked source snapshots below use full commit IDs.
 
-## Publication preparation
-
-The [reproducibility audit](publication/REPRODUCIBILITY_AUDIT.md) records the source versions inspected on 3 December 2026, missing inputs and dependencies, and the work needed before publication. The [repository manifest](publication/repository-manifest.json) records full commit IDs. All seven downstream analysis snapshots have been confirmed by the corresponding author for the intended publication manuscript. The listed Holi releases are confirmed for main eukaryotic processing and linked to their resolved commits. Microbial processing used a separate workflow whose exact version remains to be recovered; original run records and execution provenance remain to be checked. The audit is a static review, and the workflows have not been rerun as part of this preparation.
-
 ## Analysis workflows
 
 Overall the analysis can be split into:
 1. Raw read trimming, QC, deduplication, mapping, taxonomic profiling and DNA damage estimation using Holi
     - Main eukaryotic Holi workflow (v0.6.4) [code](https://github.com/GeoGenetics/aeDNA/tree/c8f5c46665c22f46fbc85018922d07c0716eb2d6) with modules [ngs-trim v0.4.4](https://github.com/GeoGenetics/ngs-trim/tree/8153334b46153c03ca7c542b9cd5adcbb7d05ca0), [ngs-derep v0.4.4](https://github.com/GeoGenetics/ngs-derep/tree/c8c815e374841d5097cebf4b824f45cbcad4500e), and [ngs-taxon v0.6.4](https://github.com/GeoGenetics/ngs-taxon/tree/f741bf33250ecf3e6f4573eaf56f45c6bee6c7cd).
     - [Main eukaryotic workflow config](1.Holi/config.yaml).
-    - [Microbial workflow config](1.Holi/config_microbial.yaml) belongs to separate processing; its exact workflow repository/commit remains to be identified (see the audit).
+    - [Microbial workflow config](1.Holi/config_microbial.yaml) belongs to separate processing; its exact workflow repository/commit is not specified here.
 2. Taxonomic refinement, DNA Age/Damage models, filtering, and visualization [here](https://github.com/GeoGenetics/Tjornin_Butterfly/tree/a8c9bb11cb6a3214ba0e300258157d66491a9852)
 3. Haplogroup determination using phylogenetic placement of animal mitochondrial DNA [here](https://github.com/YCWangLab/Tjornin_mitochondrial_placement/tree/6fa53bb2c20106b2b1912552c9d15fbcaecb6925)
 4. Microbial taxonomic profiling, diversity analyses, source-tracking approaches and functional profiling: [here](https://github.com/mateumenendez/tjornin-microbial-analysis/tree/acdcd0b945c2d48fff3c3caa51d3223c29c0ba9f)

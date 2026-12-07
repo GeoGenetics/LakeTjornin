@@ -23,4 +23,4 @@ The uncompressed SHA-256 must be:
 
 The compressed file is 28,602,039 bytes (27.28 MiB); decompression produces 127,949,723 bytes. Only the gzip file is tracked in Git.
 
-The pinned Butterfly notebooks refer to `../supplementary_data_main/datfilt.tsv`. Decompress and stage this file at that location relative to their analysis directory. Other inputs (including dates and aggregated statistics) and helper scripts are still required; their absence is documented in the [audit](../publication/REPRODUCIBILITY_AUDIT.md). The notebooks have not been rerun with this deposited table.
+The pinned Butterfly notebooks refer to `../supplementary_data_main/datfilt.tsv`. Decompress and stage this file at that location relative to their analysis directory. Other inputs (including dates and aggregated statistics) and helper scripts are still required and are not included in this data directory. The notebooks have not been rerun with this deposited table.
