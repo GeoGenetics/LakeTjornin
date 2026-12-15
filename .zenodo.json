@@ -1,220 +1,302 @@
 {
   "creators": [
     {
-      "name": "Kurt H. Kjær"
+      "name": "Kurt H. Kjær",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Anthony H. Ruter"
+      "name": "Anthony H. Ruter",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Mateu Menendez-Serra"
+      "name": "Mateu Menendez-Serra",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Nicola A. Vogel"
+      "name": "Nicola A. Vogel",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Abigail D. Ramsøe"
+      "name": "Abigail D. Ramsøe",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Wesley R. Farnsworth"
+      "name": "Wesley R. Farnsworth",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Marie-Louise Siggaard-Andersen"
+      "name": "Marie-Louise Siggaard-Andersen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Zihao Huang"
+      "name": "Zihao Huang",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Department of Genetics, University of Cambridge, Downing Street, Cambridge CB2 3EJ, United Kingdom.; Group of Alpine Paleoecology and Human Adaptation (ALPHA), State Key Laboratory of Tibetan Plateau Earth System, Resources and Environment (TPESRE), Institute of Tibetan Plateau Research, Chinese Academy of Sciences, Beijing 100101, China."
     },
     {
-      "name": "Finn Callahan"
+      "name": "Finn Callahan",
+      "affiliation": "Center for Computational Biology, University of California, Berkeley, 108 Stanley Hall, Berkeley, CA 94720, USA."
     },
     {
-      "name": "Fantin Mesny"
+      "name": "Fantin Mesny",
+      "affiliation": "Department of Evolutionary Biology and Environmental Studies, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
     },
     {
-      "name": "Thorfinn S. Korneliussen"
+      "name": "Thorfinn S. Korneliussen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Karina K. Sand"
+      "name": "Karina K. Sand",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Ana Prohaska"
+      "name": "Ana Prohaska",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Lasse Vinner"
+      "name": "Lasse Vinner",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Jesper Stenderup"
+      "name": "Jesper Stenderup",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Martin Sikora"
+      "name": "Martin Sikora",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Olafur Ingolfsson"
+      "name": "Olafur Ingolfsson",
+      "affiliation": "Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Bjarni F. Einarsson"
+      "name": "Bjarni F. Einarsson",
+      "affiliation": "The Archaeological Office (Fornleifafræðistofan), Ægisgötu 10, 101 Reykjavík, Iceland."
     },
     {
-      "name": "Egill Erlendsson"
+      "name": "Egill Erlendsson",
+      "affiliation": "Faculty of Life and Environmental Sciences and Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Jesper Petersen"
+      "name": "Jesper Petersen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Moesgaard Museum, Moesgård allé 15, 8270 Højbjerg, Denmark."
     },
     {
-      "name": "Peter C. Ilsøe"
+      "name": "Peter C. Ilsøe",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Esther R. Guðmundsdóttir"
+      "name": "Esther R. Guðmundsdóttir",
+      "affiliation": "Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Arni Einarsson"
+      "name": "Arni Einarsson",
+      "affiliation": "Icelandic Institute of Natural History, Sæmundargata 2, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Jón Eiríksson"
+      "name": "Jón Eiríksson",
+      "affiliation": "Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Frederikke M. Sønderborg"
+      "name": "Frederikke M. Sønderborg",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Ladislav Hamerlík"
+      "name": "Ladislav Hamerlík",
+      "affiliation": "Department of Biology and Environmental Studies, Faculty of Natural Sciences, Matej Bel University, Tajovskeho 40, 974 01 Banska Bystrica, Slovakia.; Institute of Zoology, Slovak Academy of Sciences, Dúbravská cesta 9, 845 06 Bratislava, Slovakia."
     },
     {
-      "name": "Scott J. Riddell"
+      "name": "Scott J. Riddell",
+      "affiliation": "Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Marcel G.A. van der Heijden"
+      "name": "Marcel G.A. van der Heijden",
+      "affiliation": "Department of Evolutionary Biology and Environmental Studies, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
     },
     {
-      "name": "Stefanie Lutz"
+      "name": "Stefanie Lutz",
+      "affiliation": "Department of Evolutionary Biology and Environmental Studies, University of Zurich, Winterthurerstrasse 190, 8057 Zurich, Switzerland."
     },
     {
-      "name": "Orri Vésteinsson"
+      "name": "Orri Vésteinsson",
+      "affiliation": "Department of Archaeology, University of Iceland, Sæmundargata 2, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Lars Wörmer"
+      "name": "Lars Wörmer",
+      "affiliation": "MARUM – Center for Marine Environmental Sciences, University of Bremen, Leobener Str. 8, 28359 Bremen, Germany."
     },
     {
-      "name": "Katherine Richardson"
+      "name": "Katherine Richardson",
+      "affiliation": "Biodiversity, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Nicolaj K. Larsen"
+      "name": "Nicolaj K. Larsen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Ainara Sistiaga"
+      "name": "Ainara Sistiaga",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Geosciences, Aarhus University, Ole Worms Allé 1, 8000 Aarhus C, Denmark."
     },
     {
-      "name": "Christoph Dockter"
+      "name": "Christoph Dockter",
+      "affiliation": "Carlsberg Research Laboratory, J. C. Jacobsens Gade 4, 1799 Copenhagen V, Denmark."
     },
     {
-      "name": "Morten E. Jørgensen"
+      "name": "Morten E. Jørgensen",
+      "affiliation": "Carlsberg Research Laboratory, J. C. Jacobsens Gade 4, 1799 Copenhagen V, Denmark."
     },
     {
-      "name": "Robbie Waugh"
+      "name": "Robbie Waugh",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK.; School of Agriculture, Food and Wine, University of Adelaide, Waite Campus, Urrbrae, South Australia, Australia, PMB 1, Glen Osmond SA 5064, Australia.; School of Life Sciences, University of Dundee, Dow Street, Dundee DD1 5EH, Scotland, UK."
     },
     {
-      "name": "Miriam Schreiber"
+      "name": "Miriam Schreiber",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK."
     },
     {
-      "name": "Joanne R. Russell"
+      "name": "Joanne R. Russell",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK."
     },
     {
-      "name": "Pete E. Hedley"
+      "name": "Pete E. Hedley",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK."
     },
     {
-      "name": "Micha Bayer"
+      "name": "Micha Bayer",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK."
     },
     {
-      "name": "Malcolm Macaulay"
+      "name": "Malcolm Macaulay",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK."
     },
     {
-      "name": "Sidsel B. Schmidt"
+      "name": "Sidsel B. Schmidt",
+      "affiliation": "International Barley Hub (IBH)/James Hutton Institute (JHI), Errol Road, Invergowrie, Dundee DD2 5DA, Scotland, UK."
     },
     {
-      "name": "Ronja Wonneberger"
+      "name": "Ronja Wonneberger",
+      "affiliation": "Swedish University of Agricultural Sciences, Alnarp, PO Box 190, SE-234 22 Lomma, Sweden."
     },
     {
-      "name": "Yu Guo"
+      "name": "Yu Guo",
+      "affiliation": "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstraße 3, 06466 Stadt Seeland, Germany."
     },
     {
-      "name": "Marina Pupke Marone"
+      "name": "Marina Pupke Marone",
+      "affiliation": "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstraße 3, 06466 Stadt Seeland, Germany."
     },
     {
-      "name": "Erwang Chen"
+      "name": "Erwang Chen",
+      "affiliation": "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstraße 3, 06466 Stadt Seeland, Germany."
     },
     {
-      "name": "Axel Himmelbach"
+      "name": "Axel Himmelbach",
+      "affiliation": "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstraße 3, 06466 Stadt Seeland, Germany."
     },
     {
-      "name": "Martin Mascher"
+      "name": "Martin Mascher",
+      "affiliation": "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstraße 3, 06466 Stadt Seeland, Germany."
     },
     {
-      "name": "Nils Stein"
+      "name": "Nils Stein",
+      "affiliation": "Leibniz Institute of Plant Genetics and Crop Plant Research (IPK), Corrensstraße 3, 06466 Stadt Seeland, Germany."
     },
     {
-      "name": "Haoran Dong"
+      "name": "Haoran Dong",
+      "affiliation": "Key Laboratory of Western China's Environmental Systems (Ministry of Education), College of Earth and Environmental Sciences, Lanzhou University, Lanzhou 730000, China."
     },
     {
-      "name": "Yuanyang Cai"
+      "name": "Yuanyang Cai",
+      "affiliation": "State Key Laboratory of Tibetan Plateau Earth System, Resources and Environment (TPESRE), Institute of Tibetan Plateau Research, Chinese Academy of Sciences, Beijing 100101, China."
     },
     {
-      "name": "Ruairidh Macleod"
+      "name": "Ruairidh Macleod",
+      "affiliation": "Department of Genetics, University of Cambridge, Downing Street, Cambridge CB2 3EJ, United Kingdom."
     },
     {
-      "name": "Lucas P.P. Braga"
+      "name": "Lucas P.P. Braga",
+      "affiliation": "Department of Genetics, University of Cambridge, Downing Street, Cambridge CB2 3EJ, United Kingdom."
     },
     {
-      "name": "Hrannar Smári Hilmarsson"
+      "name": "Hrannar Smári Hilmarsson",
+      "affiliation": "Landbúnaðarháskóli Íslands (Agricultural University of Iceland), Hvanneyri, 311 Borgarnes, Iceland."
     },
     {
-      "name": "Chai Hao Chiu"
+      "name": "Chai Hao Chiu",
+      "affiliation": "Crop Science Centre, University of Cambridge, 93 Lawrence Weaver Road, Cambridge CB3 0LE, United Kingdom."
     },
     {
-      "name": "Astrid K. N. Iversen"
+      "name": "Astrid K. N. Iversen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Nuffield Department of Clinical Neurosciences, John Radcliffe Hospital, University of Oxford, Weatherall Institute of Molecular Medicine, John Radcliffe Hospital, Oxford OX3 9DS, UK."
     },
     {
-      "name": "Michael K. Borregaard"
+      "name": "Michael K. Borregaard",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Guðrún Þ. Larsen"
+      "name": "Guðrún Þ. Larsen",
+      "affiliation": "Institute of Earth Sciences, University of Iceland, Sturlugata 7, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Skafti Brynjolfsson"
+      "name": "Skafti Brynjolfsson",
+      "affiliation": "Icelandic Institute of Natural History, Sæmundargata 2, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Árni D. Júlíusson"
+      "name": "Árni D. Júlíusson",
+      "affiliation": "Faculty of Humanities, University of Iceland, Sæmundargötu 2, 102 Reykjavík, Iceland."
     },
     {
-      "name": "Ralph Fyfe"
+      "name": "Ralph Fyfe",
+      "affiliation": "Faculty of Science and Engineering, University of Plymouth, SoGEES, University of Plymouth, Plymouth PL4 8AA, United Kingdom."
     },
     {
-      "name": "Laura Scoble"
+      "name": "Laura Scoble",
+      "affiliation": "Faculty of Science and Engineering, University of Plymouth, SoGEES, University of Plymouth, Plymouth PL4 8AA, United Kingdom."
     },
     {
-      "name": "Max Ramsøe"
+      "name": "Max Ramsøe",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
       "name": "AEGIS Consortium"
     },
     {
-      "name": "Richard Durbin"
+      "name": "Richard Durbin",
+      "affiliation": "Department of Genetics, University of Cambridge, Downing Street, Cambridge CB2 3EJ, United Kingdom."
     },
     {
-      "name": "Rasmus Nielsen"
+      "name": "Rasmus Nielsen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Department of Integrative Biology, University of California, Berkeley, 108 Stanley Hall, Berkeley, CA 94720, USA."
     },
     {
-      "name": "Yucheng Wang"
+      "name": "Yucheng Wang",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Department of Genetics, University of Cambridge, Downing Street, Cambridge CB2 3EJ, United Kingdom.; Group of Alpine Paleoecology and Human Adaptation (ALPHA), State Key Laboratory of Tibetan Plateau Earth System, Resources and Environment (TPESRE), Institute of Tibetan Plateau Research, Chinese Academy of Sciences, Beijing 100101, China."
     },
     {
-      "name": "Mikkel W. Pedersen"
+      "name": "Mikkel W. Pedersen",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "Antonio Fernandez-Guerra"
+      "name": "Antonio Fernandez-Guerra",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark."
     },
     {
-      "name": "David J. Meltzer"
+      "name": "David J. Meltzer",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Department of Anthropology, Southern Methodist University, 3225 Daniel Avenue, Heroy Hall, Dallas, TX 75275, USA."
     },
     {
-      "name": "Eske Willerslev"
+      "name": "Eske Willerslev",
+      "affiliation": "GeoGenetics, Globe Institute, University of Copenhagen, Øster Voldgade 5-7, 1350 Copenhagen K, Denmark.; Department of Genetics, University of Cambridge, Downing Street, Cambridge CB2 3EJ, United Kingdom.; MARUM – Center for Marine Environmental Sciences, University of Bremen, Leobener Str. 8, 28359 Bremen, Germany."
     }
-  ]
+  ],
+  "title": "LakeTjornin: repository accompanying Environmental DNA Reveals Reykjavík’s Human and Ecological History",
+  "description": "Repository accompanying Environmental DNA Reveals Reykjavík’s Human and Ecological History. Includes Holi configuration files, pinned links to associated analysis repositories, supplementary tephra and XRF workbooks, and a losslessly compressed filtered LCA/metaDMG table with provenance and checksums. Linked external repositories and reference databases are not bundled in this archive. Reference databases are available on request from the corresponding author.",
+  "upload_type": "software",
+  "related_identifiers": [
+    {
+      "identifier": "10.1101/2025.10.08.681091",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "license": "GPL-3.0"
 }
