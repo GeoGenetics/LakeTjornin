@@ -1,5 +1,11 @@
 # LakeTjornin
 
+## Repository archive
+
+The publication snapshot **v1.0.0** is archived on Zenodo: [10.5281/zenodo.25230827](https://doi.org/10.5281/zenodo.25230827). Use this DOI to cite the exact repository version accompanying the paper.
+
+The DOI covering all versions is [10.5281/zenodo.25230826](https://doi.org/10.5281/zenodo.25230826).
+
 ## This repo is the documentation following the Environmental DNA Reveals Reykjavík’s Human and Ecological History preprint
 
 **Please cite** 
